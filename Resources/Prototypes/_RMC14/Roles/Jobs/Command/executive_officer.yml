@@ -11,6 +11,12 @@
   - !type:DepartmentTimeRequirement
     department: CMMilitaryPolice
     time: 18000 # 5 hours
+  - !type:DepartmentTimeRequirement
+    department: CMRequisitions
+    time: 18000 # 5 hours
+  - !type:DepartmentTimeRequirement
+    department: CMAuxiliarySupport
+    time: 18000 # 5 hours
   ranks:
     RMCRankCaptain: []
   weight: 5
