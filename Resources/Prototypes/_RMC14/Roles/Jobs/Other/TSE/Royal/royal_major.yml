@@ -60,7 +60,7 @@
     id: RMCIDRoyalMarines
     belt: RMCMatebaBeltLuxuriousFilled
     back: RMCSatchelLightpackFilledRoyalMedic
-    pocket1: RMCPouchToolsSoc # TODO RMC14 I think there are like 3 different PRs adding the full version of this so fix that when one of those is merged
+    pocket1: RMCPouchToolsFilledRCM
     pocket2: RMCPouchMedkitFillRoyal
 
 - type: playTimeTracker
@@ -71,4 +71,4 @@
   id: RMCJobIconRoyalMajor
   icon:
     sprite: _RMC14/Interface/cm_job_icons.rsi
-    state: rmc_commander
+    state: rmc_major

@@ -5,11 +5,11 @@
   description: rmc-ghost-role-information-rcm-description
   playTimeTracker: RMCJobRoyalLieutenant
   ranks:
-    RMCRankTSELieutenant: [ ] # According to CM13 devs
+    RMCRankTSESecondLieutenant: [ ] # According to CM13 devs
   startingGear: RMCGearRoyalLieutenant # If you don't pronounce it "leftenant"
   icon: "RMCJobIconRoyalLieutenant" # You should be banned for being LRP
   joinNotifyCrew: false
-  supervisors: cm-job-supervisors-royal-major
+  supervisors: cm-job-supervisors-royal-captain
   spawnMenuRoleName: RCM Lieutenant # I echo the sentiment here
   special:
   - !type:AddComponentSpecial
@@ -40,6 +40,11 @@
     - type: RMCPointing
     - type: CommandAccent
     - type: ViewIntelObjectives
+    - type: SquadLeader
+      icon:
+       sprite: _RMC14/Interface/cm_job_icons.rsi
+       state: rmc_lieutenant
+    - type: RMCTrackable
     - type: JobPrefix
       prefix: rmc-job-prefix-rcm-lieutenant
   hidden: true
@@ -60,7 +65,7 @@
     id: RMCIDRoyalMarines
     belt: RMCBeltHolsterPistolFilledL54
     back: RMCSatchelLightpackFilledRoyalMedic
-    pocket1: RMCPouchToolsSoc # TODO RMC14 I think there are like 3 different PRs adding the full version of this so fix that when one of those is merged
+    pocket1: RMCPouchToolsFilledRCM
     pocket2: RMCPouchMedkitFillRoyal
 
 - type: playTimeTracker
