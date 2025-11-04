@@ -64,6 +64,8 @@ rmc-keloderm-container-label-text = KD
 rmc-merabic-container-label-text = MB
 rmc-russianred-container-label-text = Rr
 rmc-imidazoline-container-label-text = IM
+rmc-gc-container-label-text = GC
+rmc-iron-container-label-text = Fe
 
 rmc-custom-container-label-text = {$customLabel}
 
@@ -83,3 +85,6 @@ antidepressant-effect-rmcparoxetine = Your mind feels much more stable.
 
 reagent-name-rmcantized = AntiZed
 reagent-desc-rmcantized = A chemical designed for use against Agent A0-3959X.91–15, colloquially known as the "Black Goo".
+
+reagent-name-gc = General Cure
+reagent-desc-gc = A vicious concoction of (almost) every chemical known to man. Treats most types of damage.
