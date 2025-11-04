@@ -26,6 +26,13 @@
   prefix: PvDM.
   paygrade: O6
 
+# Any player with medium-high law understanding, with active admin supervision
+- type: rank
+  id: RMCRankProvostAgent
+  name: Special Agent
+  prefix: PvSA.
+  paygrade: A
+
 # Fax responder
 - type: rank
   id: RMCRankProvostCommunicationsOfficer
