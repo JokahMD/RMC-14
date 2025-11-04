@@ -4,8 +4,8 @@ meta:
   engineVersion: 264.0.2
   forkId: ""
   forkVersion: ""
-  time: 10/20/2025 02:01:47
-  entityCount: 29819
+  time: 11/04/2025 11:06:58
+  entityCount: 29815
 maps:
 - 1
 grids:
@@ -53374,7 +53374,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -40716.61
+      secondsUntilStateChange: -41079
       state: Opening
   - uid: 133
     components:
@@ -53870,7 +53870,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -42796.043
+      secondsUntilStateChange: -43158.434
       state: Opening
   - uid: 200
     components:
@@ -53882,7 +53882,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -42797.074
+      secondsUntilStateChange: -43159.465
       state: Opening
   - uid: 201
     components:
@@ -53915,7 +53915,7 @@ entities:
       pos: 127.5,-79.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -45239.71
+      secondsUntilStateChange: -45602.1
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -53987,7 +53987,7 @@ entities:
       pos: 77.5,-75.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -41801.074
+      secondsUntilStateChange: -42163.465
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -54008,7 +54008,7 @@ entities:
       pos: 80.5,-75.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -41800.777
+      secondsUntilStateChange: -42163.168
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -54113,7 +54113,7 @@ entities:
       pos: 63.5,-64.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -42096.742
+      secondsUntilStateChange: -42459.133
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -54510,7 +54510,7 @@ entities:
       pos: 68.5,-33.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -43279.207
+      secondsUntilStateChange: -43641.598
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -59872,7 +59872,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 865.2991347
     - type: Door
-      secondsUntilStateChange: -43329.31
+      secondsUntilStateChange: -43691.7
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -59887,7 +59887,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 865.2991347
     - type: Door
-      secondsUntilStateChange: -43329.31
+      secondsUntilStateChange: -43691.7
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -60420,7 +60420,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 2393.0309403
     - type: Door
-      secondsUntilStateChange: -41801.574
+      secondsUntilStateChange: -42163.965
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -60436,7 +60436,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 2393.0309403
     - type: Door
-      secondsUntilStateChange: -41801.574
+      secondsUntilStateChange: -42163.965
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -60452,7 +60452,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 2078.4979215
     - type: Door
-      secondsUntilStateChange: -42116.11
+      secondsUntilStateChange: -42478.5
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -60468,7 +60468,7 @@ entities:
     - type: CMDoubleDoor
       lastOpeningAt: 2078.4979215
     - type: Door
-      secondsUntilStateChange: -42116.11
+      secondsUntilStateChange: -42478.5
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -177678,7 +177678,7 @@ entities:
       pos: 126.5,-167.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -60889.742
+      secondsUntilStateChange: -61252.133
       state: Opening
   - uid: 24293
     components:
@@ -201233,6 +201233,13 @@ entities:
     - type: Transform
       pos: 176.5,-61.5
       parent: 1
+- proto: RMCPowerCellHyperEmpty
+  entities:
+  - uid: 29097
+    components:
+    - type: Transform
+      pos: 86.5,-90.5
+      parent: 1
 - proto: RMCPropCommunicationsConsole
   entities:
   - uid: 28143
@@ -207386,95 +207393,70 @@ entities:
       parent: 1
 - proto: RMCWallSolarisRockTimed
   entities:
-  - uid: 29097
-    components:
-    - type: Transform
-      pos: 15.5,-134.5
-      parent: 1
   - uid: 29098
     components:
     - type: Transform
-      pos: 13.5,-134.5
+      pos: 12.5,-118.5
       parent: 1
   - uid: 29099
     components:
     - type: Transform
-      pos: 15.5,-133.5
+      pos: 12.5,-119.5
       parent: 1
   - uid: 29100
     components:
     - type: Transform
-      pos: 14.5,-134.5
+      pos: 12.5,-120.5
       parent: 1
   - uid: 29101
     components:
     - type: Transform
-      pos: 12.5,-133.5
+      pos: 13.5,-118.5
       parent: 1
   - uid: 29102
     components:
     - type: Transform
-      pos: 15.5,-132.5
+      pos: 13.5,-119.5
       parent: 1
   - uid: 29103
     components:
     - type: Transform
-      pos: 14.5,-133.5
+      pos: 13.5,-120.5
       parent: 1
   - uid: 29104
     components:
     - type: Transform
-      pos: 11.5,-134.5
+      pos: 14.5,-119.5
       parent: 1
   - uid: 29105
     components:
     - type: Transform
-      pos: 15.5,-131.5
+      pos: 14.5,-120.5
       parent: 1
   - uid: 29106
     components:
     - type: Transform
-      pos: 13.5,-132.5
+      pos: 14.5,-121.5
       parent: 1
   - uid: 29107
     components:
     - type: Transform
-      pos: 14.5,-132.5
+      pos: 15.5,-119.5
       parent: 1
   - uid: 29108
     components:
     - type: Transform
-      pos: 11.5,-136.5
+      pos: 15.5,-120.5
       parent: 1
   - uid: 29109
     components:
     - type: Transform
-      pos: 13.5,-133.5
+      pos: 15.5,-121.5
       parent: 1
   - uid: 29110
     components:
     - type: Transform
-      pos: 12.5,-135.5
-      parent: 1
-  - uid: 29111
-    components:
-    - type: Transform
-      pos: 11.5,-133.5
-      parent: 1
-  - uid: 29112
-    components:
-    - type: Transform
-      pos: 16.5,-133.5
-      parent: 1
-  - uid: 29113
-    components:
-    - type: Transform
-      pos: 11.5,-135.5
-      parent: 1
-  - uid: 29114
-    components:
-    - type: Transform
-      pos: 12.5,-134.5
+      pos: 16.5,-120.5
       parent: 1
 - proto: RMCWallStrataRock
   entities:
